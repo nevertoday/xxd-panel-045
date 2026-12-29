@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 045｜Cozy Block City: rebuilds the photo's subject as a soothing 3D isometric block sculpture — rounded, simple modules with soft matte surfaces like paper pulp, wood, pastel wax or soft material, stacked, nested, staggered and partly floating to keep the subject's proportions, curves and negative space, with soft shadows and generous whitespace. Colours are analysed from each photo and made lighter, clearer and gentler, with a few lively accents. A two-to-five-word title, a few tags, numbers or direction words (no years) run along block edges and seams. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-045 or asks for soft toy-block sculptures, rounded isometric 3D or cosy art-toy style from a photo.",
+  "skill_description": "XXD Panel 045｜Pastel Rounded Blocks · Isometric Rebuild · Mini Diorama: rebuilds the photo's subject as a soothing 3D isometric block sculpture — rounded, simple modules with soft matte surfaces like paper pulp, wood, pastel wax or soft material, stacked, nested, staggered and partly floating to keep the subject's proportions, curves and negative space, with soft shadows and generous whitespace. Colours are analysed from each photo and made lighter, clearer and gentler, with a few lively accents. A two-to-five-word title, a few tags, numbers or direction words (no years) run along block edges and seams. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-045 or asks for soft toy-block sculptures, rounded isometric 3D or cosy art-toy style from a photo. Formerly Cozy Block City.",
   "short_description": "柔彩圆角块·等轴测重构·微缩沙盘：把照片主体搭成一件圆润哑光、配色取自原图的等距治愈积木雕塑",
   "zh-CN": {
     "name": "柔彩圆角块·等轴测重构·微缩沙盘",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Cozy Block City",
+    "name": "Pastel Rounded Blocks · Isometric Rebuild · Mini Diorama",
+    "old_name": "Cozy Block City",
+    "open": "Casual photos of cold drinks or small cars mostly turn into building-block models here. The colours are softened into lighter tones, with small type laid out around the scene like a poster.",
+    "points": [
+      {
+        "title": "One blue cube outside the base",
+        "text": "The seaside photo has two cold drinks sitting by the water. In the finished poster, the glasses and waves are stacked into neat blocks, except one small blue cube sits loose right out in front. That single stray piece looks like a spare part left over after a build, giving the whole thing a real sense of having been assembled.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "A reflection made of solid blocks",
+        "text": "In the one with the sports car by a red desert wall, even the reflection is built from solid blocks. Down in the bottom row, the reflected pair of red-rimmed wheels is set right into the bricks. Building a weightless reflection out of thick bricks feels quietly funny. The neater the build, the stronger that deadpan absurdity becomes.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "To get a block look that isn't harsh on the eyes, write “soft diffuse reflection”. Scattering the light keeps the surface from looking glossy. Take the main colours from the original photo, lighten them and lower the contrast, and pair them with rounded blocks. Try it on a bookshop, and the wooden shelves and old books will turn into pastel blocks too.",
+    "trick_prompt": "Isometric rebuild of the main subject as a rounded building-block sculpture, matte finish with soft diffuse reflection, a slight chalky pastel feel, and soft shadows; main colours taken from the original photo, brightened with lower contrast, no plastic highlights.",
+    "when": "Best for photos with clear blocks of colour: cold drinks, small cars, potted plants, or ice-cream cones.",
     "tagline": "Rebuilds the subject of your photo as a rounded, touchable block sculpture in gentle colours.",
     "look": "The subject is taken apart, edited and rebuilt from simple rounded modules into a block sculpture with 3D isometric depth: blocks of different sizes at staggered heights, slotting in front of and behind one another and sometimes floating, keeping the original's proportions, curves and negative space. The blocks have a fine matte finish like paper pulp, wood, pastel wax or soft material, with rounded corners and gentle shadows. Colours are read from each photo, then lightened and cleaned into softer, clearer tones with just a few lively accents. Text is a two-to-five-word title with a few places, numbers, direction words or tiny notes, never a year, set along block edges and seams.",
     "traits": ["Rounded modules", "Isometric depth", "Matte touch", "Colours from the photo", "Soothing"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "癒しのブロック都市",
-    "tagline": "写真の主役を、丸く、触れたくなる、やさしい色のブロック彫刻に組み直します。",
+    "name": "淡い角丸の積み木・アイソメトリック再構成・箱庭",
+    "old_name": "癒しのブロック都市",
+    "open": "何気なく撮った冷たい飲み物や車も、ここではたいてい積み木の置物に変わります。色を淡くして小さな英字を添えた、1枚のポスターに仕上がります。",
+    "points": [
+      {
+        "title": "土台の外に落ちた青い積み木",
+        "text": "元写真では、海辺に2杯の冷たい飲み物が並んでいます。仕上がりではグラスも波も四角い積み木で組まれていますが、土台の外の手前に青い積み木が1つだけ落ちています。枠から外れたこの1つのおかげで、作り終えてパーツが1つ余ったときのような、本当に組んだ実感が出ています。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "水面の映り込みをソリッドな積み木に",
+        "text": "砂漠の赤い壁とスポーツカーの1枚では、車体の映り込みまでソリッドな積み木になっています。水面に映った2つの赤い縁の車輪も、いちばん下の段の積み木にしっかりはめ込まれています。実体のない映り込みと分厚い積み木を組み合わせるからこそ、きっちり組むほど、真面目ゆえのおかしみが出てきます。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "ぎらつかない積み木感を出したいときは、プロンプトに「柔らかな拡散反射」と書いておきます。光がほどよく散らばって、表面がテカテカしなくなります。元画像の主色の明度を上げてコントラストを抑え、角丸の積み木と組み合わせれば十分です。本屋を描くときに使えば、木の本棚や古本も淡い色の積み木に変わります。",
+    "trick_prompt": "被写体をアイソメトリックの角丸積み木彫刻に再構成。マットな質感と柔らかな拡散反射、チョークやパステルのような触感、柔らかい影。元画像の主色は明度を上げてコントラストを抑え、プラスチックのハイライトはなし。",
+    "when": "色の面がはっきり分かれた写真がいちばん合います。冷たい飲み物、車、鉢植え、コーンのアイスなどです。",
+    "tagline": "写真の被写体を、角が丸くて触れたくなる、やさしい色の積み木の彫刻に組み直します。",
     "look": "主役をいったん分解して取捨選択し、丸くシンプルなモジュールで 3D の等角的な奥行きをもつブロック彫刻に組み直します。大小のブロックが高さをずらし、前後に差し込まれ、ところどころ浮かびながら、元の比率、曲線、余白の形を保ちます。ブロックは紙粘土、木、パステルワックス、柔らかい素材のような繊細なつや消しで、角は丸く影はやわらかです。色は一枚ごとに写真から読み取り、明るく濁りのない柔らかな色に整え、生き生きした差し色を数か所だけ置きます。文字は二〜五語のタイトルに、少しの地名、番号、方角の言葉、小さな注記を添え、年号は入れずにブロックの縁や継ぎ目に沿わせます。",
-    "traits": ["丸いモジュール", "等角の奥行き", "つや消しの手ざわり", "写真から取った色", "癒し"],
+    "traits": ["角丸モジュール", "アイソメトリックの奥行き", "マットな触感", "元写真の色", "癒やし"],
     "good": [
       "量感や比率に特徴のある建物や物：小さな家、灯台、電気スタンド、小さな汽車",
       "丸みのある動物や植物：猫、ペンギン、大きな木、多肉植物の鉢",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "힐링 블록 도시",
-    "tagline": "사진의 주인공을 둥글고 만지고 싶은, 부드러운 색의 블록 조각으로 다시 쌓습니다.",
+    "name": "파스텔 둥근 블록 · 아이소메트릭 재구성 · 디오라마",
+    "old_name": "힐링 블록 도시",
+    "open": "무심코 찍은 차가운 음료나 작은 자동차 사진이 여기선 대부분 블록 장식품이 돼요. 색을 연하게 빼고 작은 영문 글자를 얹어 포스터 한 장으로 엮어요.",
+    "points": [
+      {
+        "title": "받침대 밖에 떨어진 파란 블록 하나",
+        "text": "바닷가에 찬 음료 두 잔을 놓은 사진이에요. 그림에선 컵과 파도를 네모 블록으로 차곡차곡 쌓았는데, 앞쪽 바닥에 파란 블록 하나만 뚝 떨어져 있어요. 이 한 조각이 제자리를 벗어나 있는 게 마치 다 맞추고 남은 부품 같아서, 직접 조립한 듯한 실감이 살아나요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "물에 비친 모습까지 꽉 찬 블록으로",
+        "text": "사막의 붉은 벽 앞에 스포츠카가 선 사진이에요. 그림에선 물에 비친 차의 모습까지 속이 꽉 찬 블록으로 조립해 버렸어요. 거꾸로 비친 붉은 테두리 바퀴 한 쌍도 맨 아래층 블록 속에 그대로 박혀 있어요. 실체 없는 물그림자와 두툼한 블록을 맞대 놓으니, 반듯하게 맞출수록 진지한 엉뚱함이 살아나요.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "눈부시지 않은 블록 느낌을 원하면 '부드러운 난반사'라고 적어 보세요. 빛이 고르게 흩어지면서 표면이 번들거리지 않아요. 원본 사진의 주색은 명도를 높이고 대비를 낮춘 뒤 둥근 블록에 입히면 돼요. 서점에 써 보면 나무 선반과 헌책도 파스텔 블록으로 변해요.",
+    "trick_prompt": "주 피사체를 아이소메트릭 둥근 블록 조형물로 재구성, 무광과 부드러운 난반사, 파스텔 왁스 촉감과 부드러운 그림자; 원본 사진 주색의 명도는 높이고 대비는 낮추며, 플라스틱 하이라이트 없음.",
+    "when": "색면이 뚜렷한 사진에 가장 잘 어울려요. 차가운 음료나 작은 자동차, 화분, 아이스크림 콘 같은 것들이요.",
+    "tagline": "블록을 쌓아 사진 속 주 피사체를 둥글고 만져 보고 싶은 부드러운 색의 조형물로 다시 만듭니다.",
     "look": "주인공을 한 번 해체하고 골라낸 뒤, 둥글고 단순한 모듈로 3D 아이소메트릭 깊이감이 있는 블록 조각을 다시 쌓습니다. 크기가 다른 블록이 높낮이를 엇갈리고 앞뒤로 끼워지며 군데군데 떠 있어, 원래의 비율, 곡선, 빈 공간의 형태를 지킵니다. 블록은 종이 반죽, 나무, 파스텔 왁스, 말랑한 소재 같은 섬세한 무광 질감이며 모서리는 둥글고 그림자는 부드럽습니다. 색은 사진마다 읽어 내 더 밝고 맑고 부드럽게 다듬고, 생기 있는 포인트 색은 몇 군데만 둡니다. 글자는 두 단어에서 다섯 단어의 제목에 약간의 지명, 번호, 방향어, 작은 메모를 곁들이며, 연도는 쓰지 않고 블록 가장자리와 이음매를 따라 놓습니다.",
-    "traits": ["둥근 모듈", "아이소메트릭 깊이", "무광 촉감", "사진에서 온 색", "힐링"],
+    "traits": ["둥근 모듈", "아이소메트릭 깊이감", "무광 질감", "원본 사진의 색", "힐링"],
     "good": [
       "부피와 비율에 개성이 있는 건물이나 사물: 작은 집, 등대, 스탠드 조명, 작은 기차",
       "형태가 둥근 동물과 식물: 고양이, 펭귄, 큰 나무, 다육 화분",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مدينة المكعبات المريحة",
-    "tagline": "يعيد بناء موضوع صورتك منحوتةَ مكعبات مستديرة تغري باللمس وبألوان لطيفة.",
+    "name": "كتل باستيل مستديرة الزوايا · إسقاط متساوي القياس · مجسم مصغر",
+    "old_name": "مدينة المكعبات المريحة",
+    "open": "صورك العفوية للمشروبات الباردة والسيارات الصغيرة تتحول هنا غالباً إلى مجسمات من المكعبات. تصبح ألوانها أفتح، وتُنسَّق المجسمات مع نصوص إنجليزية صغيرة في ملصق واحد.",
+    "points": [
+      {
+        "title": "مكعب أزرق خارج القاعدة",
+        "text": "تعرض الصورة الأصلية كوبين من المشروبات الباردة أمام البحر. في العمل النهائي، يتحول الكوبان والأمواج إلى مكعبات متراصة، لكن مكعباً أزرق واحداً يستقر خارج القاعدة في الأمام. هذه القطعة المنفردة، كأنها مكعب زائد بقي بعد التجميع، هي التي تعطي المشهد إحساساً حقيقياً بالتركيب.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "الانعكاس على الماء بمكعبات مصمتة",
+        "text": "في صورة السيارة الرياضية أمام الجدار الصحراوي الأحمر، حتى انعكاس السيارة على الماء بُني من مكعبات مصمتة. وتظهر العجلتان بطوقيهما الأحمرين في الانعكاس أيضاً مدمجتين داخل الطبقة السفلية من المكعبات. الجمع بين انعكاس غير ملموس ومكعبات سميكة يبدو طريفاً، وكلما زاد الترتيب دقة، بدت العبثية أكثر جدية.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "للحصول على مظهر المكعبات من دون لمعان مزعج للعين، اكتب «انعكاس منتشر ناعم»؛ فعندما يتشتت الضوء، لا يبدو السطح لامعاً أو ذا لمعة زيتية. يكفي أن ترفع سطوع الألوان الرئيسية في الصورة الأصلية وتخفض تباينها، مع استخدام كتل مستديرة الزوايا. وإذا طبّقت الفكرة على متجر كتب، فستتحول الأرفف الخشبية والكتب القديمة أيضاً إلى مكعبات بألوان باستيل ناعمة.",
+    "trick_prompt": "أعد بناء الموضوع على هيئة منحوتة مكعبات مستديرة الزوايا بإسقاط متساوي القياس، بملمس مطفأ وانعكاس منتشر ناعم، مع إحساس لمسي يشبه الطباشير الشمعي وظلال خفيفة. استخدم الألوان الرئيسية للصورة الأصلية مع رفع السطوع وخفض التباين، ودون لمعان البلاستيك.",
+    "when": "الصور ذات المساحات اللونية الواضحة هي الأنسب: مشروبات باردة أو سيارات صغيرة أو نباتات في أصص أو مخاريط مثلجات.",
+    "tagline": "يعيد بناء موضوع صورتك على هيئة منحوتة من مكعبات مستديرة الزوايا تغري باللمس، ذات ألوان ناعمة.",
     "look": "يُفكَّك الموضوع ويُنتقى منه ثم يُعاد بناؤه من وحدات مستديرة بسيطة في منحوتة مكعبات ذات عمق إيزومتري ثلاثي الأبعاد: كتل بأحجام مختلفة على ارتفاعات متدرجة، تتداخل أماماً وخلفاً وتطفو أحياناً، مع الحفاظ على نِسب الأصل ومنحنياته وفراغاته. للمكعبات ملمس مطفأ ناعم كعجينة الورق أو الخشب أو شمع الباستيل أو المواد الطرية، بزوايا مستديرة وظلال خفيفة. تُقرأ الألوان من كل صورة ثم تُفتَّح وتُصفّى إلى درجات أنعم وأصفى مع لمسات حيوية قليلة. النص عنوان من كلمتين إلى خمس، مع بضعة أماكن أو أرقام أو كلمات اتجاه أو ملاحظات صغيرة، دون ذكر سنة، يمتد على حواف المكعبات وفواصلها.",
-    "traits": ["وحدات مستديرة", "عمق إيزومتري", "ملمس مطفأ", "ألوان من الصورة", "مريح"],
+    "traits": ["كتل مستديرة الزوايا", "عمق بإسقاط متساوي القياس", "ملمس مطفأ", "ألوان الصورة الأصلية", "مريح للنفس"],
     "good": [
       "مبانٍ أو أشياء بأحجام ونِسب مميزة: بيت صغير، منارة، مصباح مكتب، قطار صغير",
       "حيوانات ونباتات بأشكال مستديرة: قطة، بطريق، شجرة كبيرة، أصيص نباتات عصارية",

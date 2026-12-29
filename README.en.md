@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 045｜Cozy Block City
+# XXD Panel 045｜Pastel Rounded Blocks · Isometric Rebuild · Mini Diorama
 
 **Rebuilds the subject of your photo as a rounded, touchable block sculpture in gentle colours.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Casual photos of cold drinks or small cars mostly turn into building-block models here. The colours are softened into lighter tones, with small type laid out around the scene like a poster.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091180646626627732"><img src="./assets/examples/sample-01.jpg" alt="One blue cube outside the base"></a><br><strong>One blue cube outside the base</strong><br>The seaside photo has two cold drinks sitting by the water. In the finished poster, the glasses and waves are stacked into neat blocks, except one small blue cube sits loose right out in front. That single stray piece looks like a spare part left over after a build, giving the whole thing a real sense of having been assembled.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091180646626627732"><img src="./assets/examples/sample-04.jpg" alt="A reflection made of solid blocks"></a><br><strong>A reflection made of solid blocks</strong><br>In the one with the sports car by a red desert wall, even the reflection is built from solid blocks. Down in the bottom row, the reflected pair of red-rimmed wheels is set right into the bricks. Building a weightless reflection out of thick bricks feels quietly funny. The neater the build, the stronger that deadpan absurdity becomes.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To get a block look that isn't harsh on the eyes, write “soft diffuse reflection”. Scattering the light keeps the surface from looking glossy. Take the main colours from the original photo, lighten them and lower the contrast, and pair them with rounded blocks. Try it on a bookshop, and the wooden shelves and old books will turn into pastel blocks too.
+
+Copy this line:
+
+> Isometric rebuild of the main subject as a rounded building-block sculpture, matte finish with soft diffuse reflection, a slight chalky pastel feel, and soft shadows; main colours taken from the original photo, brightened with lower contrast, no plastic highlights.
+
+**When to use it:** Best for photos with clear blocks of colour: cold drinks, small cars, potted plants, or ice-cream cones.
+
+**Formerly:** Cozy Block City<br>**Keywords:** Rounded modules · Isometric depth · Matte touch · Colours from the photo · Soothing
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 045 prompt.
 
-- **What it looks like:** The subject is taken apart, edited and rebuilt from simple rounded modules into a block sculpture with 3D isometric depth: blocks of different sizes at staggered heights, slotting in front of and behind one another and sometimes floating, keeping the original's proportions, curves and negative space. The blocks have a fine matte finish like paper pulp, wood, pastel wax or soft material, with rounded corners and gentle shadows. Colours are read from each photo, then lightened and cleaned into softer, clearer tones with just a few lively accents. Text is a two-to-five-word title with a few places, numbers, direction words or tiny notes, never a year, set along block edges and seams.
-- **Keywords:** Rounded modules · Isometric depth · Matte touch · Colours from the photo · Soothing
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
